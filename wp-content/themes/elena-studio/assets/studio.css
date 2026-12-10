@@ -478,7 +478,7 @@
 /* Hero: Bild unverändert oben, Text darunter ------------- */
 .es-hero { display: block; min-height: 0; }
 .es-hero__media { position: relative; inset: auto; }
-.es-hero__media img { display: block; height: auto; aspect-ratio: 1245 / 617; object-fit: cover; transform: none; animation: none; }
+.es-hero__media img { display: block; height: auto; aspect-ratio: 1245 / 617; max-height: 75vh; max-height: 75svh; object-fit: cover; object-position: center 35%; transform: none; animation: none; }
 .es-hero__media::after { display: none; }
 .es-hero__content { padding-top: clamp(48px, 8vh, 90px); }
 .es-hero__scroll { display: none; }
