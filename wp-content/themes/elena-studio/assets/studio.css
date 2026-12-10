@@ -474,3 +474,14 @@
 .es-compare__photo img { object-position: var(--ph-pos, 50% 50%); }
 .es-compare__paint { object-position: var(--pa-pos, 50% 50%); transform: scale(var(--pa-zoom, 1)); transform-origin: var(--pa-pos, 50% 50%); }
 .es-compare-card--big .es-compare { aspect-ratio: 3 / 2; max-width: 980px; }
+
+/* Hero: Bild unverändert oben, Text darunter ------------- */
+.es-hero { display: block; min-height: 0; }
+.es-hero__media { position: relative; inset: auto; }
+.es-hero__media img { display: block; height: auto; aspect-ratio: 1245 / 617; object-fit: cover; transform: none; animation: none; }
+.es-hero__media::after { display: none; }
+.es-hero__content { padding-top: clamp(48px, 8vh, 90px); }
+.es-hero__scroll { display: none; }
+/* Navigation liegt auf dem hellen Himmel: dunkle Schrift */
+.es-home .es-header:not(.is-solid) { color: var(--es-ink); }
+.es-home .es-header:not(.is-solid) .es-logo img { filter: none; }
